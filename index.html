@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Senja - Coffee Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5eee6;
+            color: #3e2723;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #3e2723;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: #fff;
+            font-size: 25px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #d7a86e;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(
+                rgba(62, 39, 35, 0.75),
+                rgba(62, 39, 35, 0.75)
+            ),
+            url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=80");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            color: white;
+            max-width: 700px;
+        }
+
+        .hero h2 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #c58b5c;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #a96f43;
+        }
+
+        /* Menu */
+        .menu {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .menu h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .menu > p {
+            margin-bottom: 35px;
+            color: #6d4c41;
+        }
+
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            margin: 15px 0 8px;
+        }
+
+        .card p {
+            color: #6d4c41;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #8d5524;
+        }
+
+        /* About */
+        .about {
+            background-color: #e3d0bd;
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #3e2723;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            .hero h2 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>☕ Kopi Senja</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">Tentang</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Secangkir Kebahagiaan</h2>
+            <p>
+                Nikmati kopi terbaik dengan suasana nyaman
+                dan rasa yang bikin ingin kembali lagi.
+            </p>
+
+            <a href="#menu" class="btn">Lihat Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+        <h2>Menu Favorit</h2>
+        <p>Pilihan kopi terbaik dari Kopi Senja</p>
+
+        <div class="menu-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80">
+
+                <h3>Espresso</h3>
+                <p>Kopi dengan rasa kuat dan aroma yang khas.</p>
+                <div class="price">Rp15.000</div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80">
+
+                <h3>Cappuccino</h3>
+                <p>Perpaduan espresso, susu, dan foam yang lembut.</p>
+                <div class="price">Rp20.000</div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80">
+
+                <h3>Iced Coffee</h3>
+                <p>Kopi dingin yang segar untuk menemani harimu.</p>
+                <div class="price">Rp18.000</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>Tentang Kami</h2>
+
+        <p>
+            Kopi Senja adalah coffee shop yang menghadirkan berbagai
+            macam kopi berkualitas dengan suasana nyaman dan santai.
+            Cocok untuk nongkrong, belajar, mengerjakan tugas,
+            maupun menikmati waktu bersama teman.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Kopi Senja Coffee Shop</p>
+        <p>📍 Jawa Timur | ☕ Open Every Day</p>
+    </footer>
+
+</body>
+</html>
